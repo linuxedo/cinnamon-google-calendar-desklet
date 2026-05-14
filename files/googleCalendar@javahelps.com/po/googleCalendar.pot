@@ -266,12 +266,12 @@ msgid "Enter gcalendar --account id"
 msgstr ""
 
 #. settings-schema.json->allNamesButton->description
-msgid "Fill in the list bellow with the names of all my calendars"
+msgid "Fill in the list below with the names of all my calendars"
 msgstr ""
 
 #. settings-schema.json->allNamesButton->tooltip
 msgid ""
-"Click to fill in the list bellow with the names of all your calendars. It "
+"Click to fill in the list below with the names of all your calendars. It "
 "may take a little while."
 msgstr ""
 
